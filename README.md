@@ -36,6 +36,9 @@ disclaimer is in `mods/Mercenaries Gaza/DISCLAIMER.md` in the download.
    The launcher extracts and checks the game data once.
 4. Choose **Launch Modded**. The first modded launch builds Gaza from your own
    game data. This takes a few minutes; later launches are quick.
+   The launcher's mod list shows a fourth entry, **Foundry Mods**, unticked
+   at first: that is where the build goes. Launch Modded builds it and ticks
+   it for you; leave it ticked.
 5. Load or start a game. Once you're in free roam, a mail tells you where to go.
 
 The game exe is not code-signed, so Windows SmartScreen or Smart App Control may
