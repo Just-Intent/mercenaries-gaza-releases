@@ -1,6 +1,8 @@
 # Mercenaries: Gaza
 
-A total-conversion mod for *Mercenaries: Playground of Destruction*, running on
+The first total-conversion mod for *Mercenaries: Playground of Destruction*, built
+with [Foundry](https://github.com/Just-Intent/mercenaries-foundry), the game's first
+full-featured world editor. It runs on
 [Mercenaries Recompiled](https://github.com/KraftMacAndChee/Mercenaries-Recompiled),
 the native Windows port of the Xbox game.
 
@@ -71,6 +73,25 @@ Open an issue on this repository. Please include:
 
 Unzip a newer release over the same folder. Your imported game data and saves
 stay.
+
+## Development timeline
+
+From the first line of the toolkit to the first alpha took about seven weeks, all
+in 2026.
+
+| Date | Milestone |
+| --- | --- |
+| 7 November | Work starts on Foundry, with tools to read the game's archives. |
+| 8 November | First edits show up in the game: text, models, textures and objects. The 3D world editor follows the same day, with a live link to the running game. |
+| 15 November | The first brand-new map is entered in the game. |
+| 16 November | Mercenaries: Gaza begins. |
+| 17 November | Ground from real map data, and the first landmarks at their real positions. |
+| 18 November | The first of Gaza's own vehicles. |
+| 19 November | Enterable HQs, the first contracts and the first cards of the new Deck. |
+| 27 November | The tunnel, new outposts and roadside checkpoints. |
+| 5 December | Work starts on the voices. |
+| 19-20 December | Helicopters, drones and vehicles remodelled in more detail. |
+| Christmas | The first public alpha. |
 
 ## Credits and licences
 
