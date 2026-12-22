@@ -91,7 +91,7 @@ in 2026.
 | 27 November | The tunnel, new outposts and roadside checkpoints. |
 | 5 December | Work starts on the voices. |
 | 19-20 December | Helicopters, drones and vehicles remodelled in more detail. |
-| 21-22 December | News broadcasts, a city that gets worse as the war goes on, events you can't stop, the dead that stay, ExOps invoices on the pay screen, and Gaza's own loading pictures. |
+| 21-22 December | News broadcasts, a city that gets worse as the war goes on, events you can't stop, the dead that stay, the dead counted on the pay screen, and Gaza's own loading pictures, ExOps invoices among them. |
 | Christmas | The first public alpha. |
 
 ## Credits and licences
