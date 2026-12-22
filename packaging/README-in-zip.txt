@@ -29,8 +29,9 @@ Smart App Control or antivirus refused the unsigned exe.
 What's in this folder
   The port's launcher and game exe, with the changes Gaza needs; foundry\
   (the Foundry toolkit and Python, which build the mod on your PC); and
-  mods\Mercenaries Gaza with mods\Foundry Console (in-game helpers and
-  logging the mod uses).
+  three mods: mods\Mercenaries Gaza, mods\Foundry Console (in-game
+  helpers and logging the mod uses) and mods\Foundry Vehicle Turning
+  (helicopters turn faster on PC; keep it ticked).
 
 Reporting a problem
   https://github.com/Just-Intent/mercenaries-gaza-releases/issues
